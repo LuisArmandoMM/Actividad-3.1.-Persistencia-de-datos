@@ -1,0 +1,16 @@
+{
+  "name": "crud-tareas-sqlite",
+  "version": "2.0.0",
+  "description": "API REST CRUD de tareas con Node.js, Express y SQLite3 (persistencia de datos)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Luis Armando Mercado Mojica",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.7"
+  }
+}
